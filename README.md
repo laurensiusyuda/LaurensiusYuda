@@ -50,16 +50,6 @@
   <img src="https://raw.githubusercontent.com/laurensiusyuda/laurensiusyuda/output/github-contribution-grid-snake.svg" alt="Snake eating my contributions" />
 </div>
 
-## 📈 Activity Graph
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=laurensiusyuda&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</div>
-
-## 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=laurensiusyuda&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
-</div>
-
 ## 🤝 Let's Connect!
 
 <div align="center">
